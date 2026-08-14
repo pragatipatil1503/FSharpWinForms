@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="FSharpWinForms">
+    <resource name="FSharpSignatureData.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpOptimizationData.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.FSharpWinForms" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.FSharpWinForms" action="remove"></resource>
+  </assembly>
+</linker>

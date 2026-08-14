@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\PRAGATI\\AA_Pragati_Docs\\FSharpWinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4E11DE-7A5E-4355-AEAD-E3AFD000C239}|FSharpWinForms.fsproj|f:\\pragati\\aa_pragati_docs\\fsharpwinforms\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}",
+      "RelativeMoniker": "D:0:0:{4C4E11DE-7A5E-4355-AEAD-E3AFD000C239}|FSharpWinForms.fsproj|solutionrelative:program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4E11DE-7A5E-4355-AEAD-E3AFD000C239}|FSharpWinForms.fsproj|f:\\pragati\\aa_pragati_docs\\fsharpwinforms\\fsharpwinforms.fsproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C4E11DE-7A5E-4355-AEAD-E3AFD000C239}|FSharpWinForms.fsproj|solutionrelative:fsharpwinforms.fsproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.fs",
+              "DocumentMoniker": "F:\\PRAGATI\\AA_Pragati_Docs\\FSharpWinForms\\Program.fs",
+              "RelativeDocumentMoniker": "Program.fs",
+              "ToolTip": "F:\\PRAGATI\\AA_Pragati_Docs\\FSharpWinForms\\Program.fs",
+              "RelativeToolTip": "Program.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-11T04:38:21.697Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FSharpWinForms",
+              "DocumentMoniker": "F:\\PRAGATI\\AA_Pragati_Docs\\FSharpWinForms\\FSharpWinForms.fsproj",
+              "RelativeDocumentMoniker": "FSharpWinForms.fsproj",
+              "ToolTip": "F:\\PRAGATI\\AA_Pragati_Docs\\FSharpWinForms\\FSharpWinForms.fsproj",
+              "RelativeToolTip": "FSharpWinForms.fsproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001351|",
+              "WhenOpened": "2026-08-11T07:33:30.439Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
